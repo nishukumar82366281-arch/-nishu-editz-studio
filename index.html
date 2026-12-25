@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nishu Editz Studio | AI Photo Prompts & Video Editing</title>
+<meta name="description" content="Explore Nishu Editz Studio: free AI photo prompts, cinematic video ideas, CapCut and VN editing resources, and Android games.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#090911">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{margin:0;background:#090911;color:#f5f3ff;font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+button{cursor:pointer}
+header{position:sticky;top:0;z-index:10;background:rgba(9,9,17,.94);backdrop-filter:blur(18px);border-bottom:1px solid #292538}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:1px;font-size:19px}
+.logo{display:grid;place-items:center;width:40px;height:40px;border-radius:13px;background:linear-gradient(135deg,#a855f7,#2563eb);box-shadow:0 0 22px #7939cc77;font-size:23px}
+.brand small{display:block;font-size:9px;letter-spacing:3px;color:#b7a6ff}
+nav{display:flex;gap:22px;font-size:14px}
+nav a:hover{color:#c4a4ff}
+.menu{display:none;background:#211a35;color:white;border:1px solid #50416e;border-radius:12px;padding:8px 14px}
+.hero{position:relative;overflow:hidden;border:1px solid #493367;border-radius:30px;margin:28px 0 0;padding:64px 35px;background:radial-gradient(ellipse at 85% 10%,#51287c 0,transparent 48%),radial-gradient(ellipse at 10% 100%,#142d65 0,transparent 48%),#12101f}
+.hero:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:36px 36px}
+.hero-content{position:relative;z-index:1;max-width:650px}
+.pill{display:inline-block;border:1px solid #7753a8;border-radius:50px;padding:6px 14px;font-size:11px;font-weight:bold;letter-spacing:2px;color:#dfcaff;background:#241934}
+h1{font-size:clamp(38px,7vw,78px);line-height:1.06;letter-spacing:-2px;margin:20px 0}
+.gradient{background:linear-gradient(90deg,#e9b8ff,#a99aff,#69caff);background-clip:text;-webkit-background-clip:text;color:transparent}
+.hero p{color:#d0cbe1;font-size:16px;max-width:550px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}
+.btn{display:inline-block;border:0;border-radius:14px;padding:13px 22px;color:white;font-weight:bold;background:linear-gradient(110deg,#9333ea,#4f46e5);box-shadow:0 6px 22px #7035c53d}
+.outline{background:#ffffff0b;border:1px solid #665778;box-shadow:none}
+.orb{position:absolute;right:-50px;bottom:-95px;width:270px;height:270px;border:1px solid #c084fc88;border-radius:50%;box-shadow:0 0 50px #a855f755,inset 0 0 60px #8b5cf655;transform:rotate(-25deg);pointer-events:none}
+.orb:before,.orb:after{content:"";position:absolute;inset:18px;border:1px solid #d8b4fe66;border-radius:50%}
+.orb:after{inset:40px}
+.search{display:flex;gap:10px;margin:24px 0 12px;background:#151420;border:1px solid #373047;border-radius:16px;padding:12px 16px;align-items:center}
+.search input{width:100%;background:transparent;color:white;border:0;outline:0}
+section{margin:42px 0}
+h2{font-size:clamp(25px,4vw,36px);letter-spacing:-.8px;margin:0 0 5px}
+.muted{color:#a9a4bd;margin:0 0 20px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tile,.prompt{background:#151420;border:1px solid #302b41;border-radius:20px;overflow:hidden}
+.tile{padding:22px;transition:transform .2s,border-color .2s}
+.tile:hover{transform:translateY(-5px);border-color:#a855f7}
+.tile .symbol{width:55px;height:55px;border-radius:17px;display:grid;place-items:center;font-size:27px;background:var(--accent);margin-bottom:16px}
+.tile h3,.prompt h3{margin:0 0 6px;font-size:19px}
+.tile p,.prompt p{font-size:14px;color:#b7b2c9;margin:0 0 12px}
+.arrow{color:#c4a5ff;font-size:13px;font-weight:bold}
+.prompts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.art{height:150px;display:flex;align-items:end;padding:16px;position:relative;overflow:hidden}
+.art:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(125deg,transparent 0 20px,#ffffff0c 21px 22px)}
+.art span{position:relative;border:1px solid #ffffff55;background:#0005;padding:5px 12px;border-radius:30px;font-size:11px;letter-spacing:2px}
+.pbody{padding:18px}
+.copy{width:100%;border:1px solid #59447b;border-radius:10px;padding:10px;color:#e6d5ff;background:#2a1d40;font-weight:bold}
+.banner{border:1px solid #50366b;border-radius:22px;background:linear-gradient(115deg,#211330,#12213b);padding:28px}
+footer{border-top:1px solid #302b41;padding:28px 0;color:#b7b2c9}
+.links{display:flex;gap:18px;flex-wrap:wrap;margin:12px 0}
+[hidden]{display:none!important}
+@media(max-width:850px){
+.grid{grid-template-columns:repeat(2,1fr)}
+.prompts{grid-template-columns:repeat(2,1fr)}
+nav{display:none;position:absolute;top:72px;left:12px;right:12px;background:#191425;border:1px solid #40344e;border-radius:16px;padding:18px;flex-direction:column}
+nav.open{display:flex}.menu{display:block}
+}
+@media(max-width:520px){
+.wrap{padding:0 14px}.hero{padding:36px 22px;margin-top:16px;border-radius:22px}
+.tile{padding:15px}.grid{gap:10px}.prompts{grid-template-columns:1fr}
+.brand{font-size:16px}.orb{opacity:.45}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap bar">
+<a class="brand" href="#home"><span class="logo">N</span><span>NISHU EDITZ<small>STUDIO</small></span></a>
+<button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">☰</button>
+<nav id="nav">
+<a href="#home">Home</a><a href="#categories">Explore</a>
+<a href="#prompts">Prompts</a><a href="#game">Game</a><a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+<main class="wrap">
+<div class="hero" id="home">
+<div class="orb"></div>
+<div class="hero-content">
+<span class="pill">✦ CREATIVE AI STUDIO</span>
+<h1>Create. Edit.<br><span class="gradient">Stand Out.</span></h1>
+<p>Nishu Editz Studio में पाएं cinematic AI photo prompts, video editing ideas और creative templates — सब एक ही जगह।</p>
+<div class="actions">
+<a class="btn" href="#prompts">Explore Prompts →</a>
+<a class="btn outline" href="#categories">All Categories</a>
+</div>
+</div>
+</div>
+<div class="search"><span>🔍</span>
+<input id="search" type="search" placeholder="Search: photo, video, CapCut, game..." aria-label="Search resources">
+</div>
+<p id="empty" hidden>No matching resources found.</p>
+<section id="categories">
+<h2>Explore Studio</h2>
+<p class="muted">अपनी पसंद की कैटेगरी चुनें।</p>
+<div class="grid">
+<a class="tile searchable" data-key="ai photo image prompts gemini" href="#prompts">
+<div class="symbol" style="--accent:linear-gradient(135deg,#a855f7,#6d28d9)">📸</div>
+<h3>AI Photo</h3><p>Creative photo prompts</p><span class="arrow">Explore →</span>
+</a>
+<a class="tile searchable" data-key="ai video cinematic" href="#video">
+<div class="symbol" style="--accent:linear-gradient(135deg,#2563eb,#0891b2)">🎬</div>
+<h3>AI Video</h3><p>Cinematic video ideas</p><span class="arrow">Explore →</span>
+</a>
+<a class="tile searchable" data-key="capcut templates" href="#capcut">
+<div class="symbol" style="--accent:linear-gradient(135deg,#db2777,#9333ea)">✂️</div>
+<h3>CapCut</h3><p>Editing resources</p><span class="arrow">Explore →</span>
+</a>
+<a class="tile searchable" data-key="vn templates editing" href="#vn">
+<div class="symbol" style="--accent:linear-gradient(135deg,#ea580c,#db2777)">📱</div>
+<h3>VN Editor</h3><p>Video editing ideas</p><span class="arrow">Explore →</span>
+</a>
+</div>
+</section>
+<section id="prompts">
+<h2>AI Photo Prompts</h2>
+<p class="muted">Prompt कॉपी करें और अपने AI image tool में इस्तेमाल करें।</p>
+<div class="prompts">
+<article class="prompt searchable" data-key="photo cinematic lion luxury">
+<div class="art" style="background:radial-gradient(circle at 70% 25%,#f5d0a9,transparent 28%),linear-gradient(135deg,#5c3c2b,#bc835b,#271b26)"><span>LUXURY</span></div>
+<div class="pbody"><h3>White Lion Portrait</h3><p>Luxury cinematic portrait concept.</p>
+<button class="copy" data-prompt="Create a realistic cinematic portrait of the person in the reference photo, preserving their facial identity. A majestic white lion stands beside them, wearing a white suit and gold chain, in front of a luxury beige building. Natural lighting, detailed textures, vertical 4:5, no watermark.">Copy Prompt</button></div>
+</article>
+<article class="prompt searchable" data-key="photo neon cyberpunk">
+<div class="art" style="background:radial-gradient(circle at 75% 30%,#f472b6,transparent 32%),linear-gradient(135deg,#11154c,#9333ea,#0891b2)"><span>NEON</span></div>
+<div class="pbody"><h3>Neon Night</h3><p>Colorful city portrait.</p>
+<button class="copy" data-prompt="Create a realistic cinematic portrait using the reference photo, preserving the person's face and identity. Neon purple and blue city lights, wet street reflections, natural skin texture, shallow depth of field, vertical 4:5, no watermark.">Copy Prompt</button></div>
+</article>
+<article class="prompt searchable" data-key="photo sunset golden portrait">
+<div class="art" style="background:radial-gradient(circle at 65% 45%,#ffe6a2,transparent 25%),linear-gradient(135deg,#742b48,#f97316,#512f5e)"><span>GOLDEN HOUR</span></div>
+<div class="pbody"><h3>Sunset Portrait</h3><p>Warm cinematic lighting.</p>
+<button class="copy" data-prompt="Create a photorealistic golden hour portrait based on the reference photo. Preserve facial identity, natural skin and hairstyle. Warm sunset backlight, soft bokeh, cinematic composition, vertical 4:5, no watermark.">Copy Prompt</button></div>
+</article>
+</div>
+</section>
+<section id="video" class="banner searchable" data-key="ai video cinematic">
+<h2>AI Video Studio</h2>
+<p>एक cinematic video idea: सूर्यास्त के समय शहर की सड़क, धीरे आगे बढ़ता कैमरा, प्राकृतिक रोशनी और smooth motion.</p>
+<button class="copy" data-prompt="A cinematic slow camera push through a city street at sunset, warm light, realistic reflections, smooth motion, detailed environment, vertical 9:16.">Copy Video Prompt</button>
+</section>
+<section id="capcut" class="banner searchable" data-key="capcut templates">
+<h2>CapCut Editing</h2>
+<p>Beat sync, slow motion और cinematic transitions के साथ अपने वीडियो को एडिट करें।</p>
+<a class="btn" href="https://www.capcut.com/" target="_blank" rel="noopener">Open CapCut ↗</a>
+</section>
+<section id="vn" class="banner searchable" data-key="vn templates editor">
+<h2>VN Editing</h2>
+<p>Short videos के लिए clean cuts, text overlays और color grading आजमाएं।</p>
+</section>
+<section id="game" class="banner searchable" data-key="game zombie android">
+<h2>🎮 Nishu Zombie Survival</h2>
+<p>Android पर हमारा zombie survival game खेलें।</p>
+<a class="btn" href="https://drive.google.com/file/d/1gspYkrEIu6bBmA970by3X36oifwJrG3z/view?usp=drivesdk" target="_blank" rel="noopener">Game APK ↗</a>
+<p class="muted">Google Drive पर APK उपलब्ध है।</p>
+</section>
+<section id="contact">
+<h2>About & Contact</h2>
+<p class="muted">Nishu Editz Studio — AI photo prompts और creative editing resources.</p>
+<div class="links">
+<a href="https://www.instagram.com/nishuvlogs836/" target="_blank" rel="noopener">Instagram ↗</a>
+<a href="https://youtube.com/@nishushorts2.0" target="_blank" rel="noopener">YouTube ↗</a>
+</div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 Nishu Editz Studio</div></footer>
+<script>
+const menu=document.getElementById('menuBtn');
+const nav=document.getElementById('nav');
+menu.addEventListener('click',()=>{
+ const open=nav.classList.toggle('open');
+ menu.setAttribute('aria-expanded',String(open));
+});
+nav.addEventListener('click',e=>{
+ if(e.target.closest('a')){
+ nav.classList.remove('open');
+ menu.setAttribute('aria-expanded','false');
+ }
+});
+document.getElementById('search').addEventListener('input',e=>{
+ const q=e.target.value.toLowerCase().trim();
+ let count=0;
+ document.querySelectorAll('.searchable').forEach(el=>{
+ const match=(el.dataset.key+' '+el.textContent).toLowerCase().includes(q);
+ el.hidden=!match;
+ if(match)count++;
+ });
+ document.getElementById('empty').hidden=count>0;
+});
+document.querySelectorAll('.copy').forEach(btn=>{
+ btn.addEventListener('click',async()=>{
+ const original=btn.textContent;
+ try{
+ await navigator.clipboard.writeText(btn.dataset.prompt);
+ btn.textContent='✓ Copied!';
+ }catch(e){
+ window.prompt('Copy this prompt:',btn.dataset.prompt);
+ }
+ setTimeout(()=>btn.textContent=original,1800);
+ });
+});
+</script>
+</body>
+</html>
